@@ -1,141 +1,126 @@
 <p align="center">
-  <b>True Optimizer</b><br/>
-  <b>Mais desempenho no Windows, com tudo registrado e reversível.</b>
+  <img src="assets/logo-animado.svg" width="150" alt="True Optimizer">
+</p>
+
+<h1 align="center">True Optimizer</h1>
+
+<p align="center">
+  <b>Mais FPS. Menos atraso. Tudo reversível.</b><br>
+  O otimizador de PC e jogos para Windows que mostra o que faz e desfaz quando você quiser.
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img alt="Baixar para Windows" src="https://img.shields.io/badge/%E2%AC%87%20Baixar%20para%20Windows-000000?style=for-the-badge" /></a>
-  <a href="../../releases"><img alt="Todas as versões" src="https://img.shields.io/badge/Todas%20as%20vers%C3%B5es-f5c542?style=for-the-badge&labelColor=f5c542&color=f5c542" /></a>
-  <a href="../../issues"><img alt="Reportar um problema" src="https://img.shields.io/badge/Reportar%20um%20problema-444?style=for-the-badge" /></a>
+  <a href="../../releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/True-Ltda/true-optimizer-releases?style=flat-square&label=vers%C3%A3o&color=f5c542"></a>
+  <a href="../../releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/True-Ltda/true-optimizer-releases/total?style=flat-square&label=downloads&color=2ea44f"></a>
+  <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-0078d6?style=flat-square">
+  <img alt="Português" src="https://img.shields.io/badge/idioma-portugu%C3%AAs-555?style=flat-square">
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/True-Ltda/true-optimizer-releases?label=vers%C3%A3o&color=f5c542" /></a>
-  <a href="../../releases"><img alt="Downloads totais" src="https://img.shields.io/github/downloads/True-Ltda/true-optimizer-releases/total?label=downloads%20totais&color=2ea44f" /></a>
-  <a href="../../releases/latest"><img alt="Downloads da última versão" src="https://img.shields.io/github/downloads/True-Ltda/true-optimizer-releases/latest/total?label=%C3%BAltima%20vers%C3%A3o&color=444" /></a>
-  <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d6" />
+  <a href="../../releases/latest"><b>Baixar</b></a> ·
+  <a href="#telas"><b>Telas</b></a> ·
+  <a href="../../releases">Novidades</a> ·
+  <a href="#perguntas-frequentes">Perguntas</a> ·
+  <a href="../../issues">Reportar&nbsp;um&nbsp;problema</a>
 </p>
 
 <p align="center">
-  <img src="assets/tela.png" alt="Painel do True Optimizer" width="900" />
+  <a href="../../releases/latest">
+    <img src="assets/teaser.gif" width="860" alt="True Optimizer em ação">
+  </a>
 </p>
 
 ---
 
-## Por que o True Optimizer?
+Um clique libera desempenho, abrir um jogo liga o Modo Jogo sozinho e cada ajuste fica no histórico para ser desfeito.
+Sem anúncios e sem mexer no que não deve.
 
-- **Tudo é registrado e pode ser desfeito.** Cada ajuste fica no histórico e você volta atrás quando quiser.
-- **Sem sujeira.** Fechar o app desfaz o que estava ativo (Modo Jogo, automações).
-- **Tudo em um lugar.** Do Boost rápido aos drivers, sem precisar de vários programas.
-- **Seguro.** Atualizações assinadas digitalmente: o app só instala o que foi publicado por nós.
-
-## Recursos
-
-### Grátis
+## Por que o True Optimizer
 
 | | |
 |---|---|
-| **Painel** | Visão geral do seu PC em tempo real |
-| **Boost rápido** | Um clique para liberar desempenho |
-| **Ajustes do Windows** | Configurações que influenciam o desempenho |
-| **RAM** | Acompanhe e libere memória |
-| **Processos** | Veja o que está rodando e o que pesa |
-| **Jogos** | Modo Jogo e histórico com **FPS médio** e **1% low** da sessão inteira |
-| **Hardware** | Informações do seu equipamento |
-| **Inicialização** | Controle o que abre junto com o Windows |
-| **Limpeza** | Remova arquivos desnecessários |
-| **Rede** | Ferramentas e ajustes de conexão |
-| **Benchmark** | Meça o desempenho do PC |
-| **Armazenamento** | Veja e gerencie o uso dos discos |
-| **Drivers** | Acompanhe seus drivers |
-| **Energia** | Planos e ajustes de energia |
-| **Restauração** | Desfaça alterações feitas pelo app |
-| **Atualização automática** | Detecta e instala versões novas, com assinatura verificada |
+| **Feito para jogos** | Encontra seus jogos sozinho e liga o Modo Jogo com o perfil de cada um. Mostra FPS médio e 1% low da sessão inteira. |
+| **Boost em um clique** | Três níveis: Leve, Equilibrado e Extremo. |
+| **Menos input lag** | Teclado e mouse sem atrasos do Windows, com teste da taxa do mouse (Hz). |
+| **GPU no máximo** | Agendamento por hardware, PCI Express sem economia e monitor na maior taxa de atualização. |
+| **Sem IA forçada** | Desliga Copilot, Recall, Clique para Fazer e a IA do Paint, do Bloco de Notas e do Edge. |
+| **Rede sem mistério** | Velocidade, ping, jitter e perda de pacotes em um só teste, além de teste e troca de DNS. |
+| **Limpeza honesta** | Mostra quanto vai liberar antes de apagar: temporários, caches de shaders e navegadores, Prefetch e mais. |
+| **Tudo reversível** | Cada mudança fica no histórico. Fechar o app desfaz o que estava ativo. |
+| **Seguro** | Compatível com anticheat e atualizações verificadas por assinatura digital. |
 
-### Premium (com conta True)
+<p align="center">
+  <img src="assets/telas/gaming.png" width="820" alt="Jogos com Modo Jogo ativo">
+</p>
+
+## Baixar
+
+Pegue o instalador na **[última versão](../../releases/latest)**:
+
+| Sistema | Arquivo |
+|---|---|
+| **Windows** 10 / 11 (64 bits) | `True.Optimizer_<versão>_x64-setup.exe` |
+
+> **Primeira vez:** se aparecer *“O Windows protegeu o computador”*, clique em **Mais informações → Executar assim mesmo**.
+> Depois disso o app se atualiza sozinho.
+
+## Telas
+
+<p align="center">
+  <img src="assets/telas.gif" width="860" alt="Telas do programa">
+  <br><sub>Painel, GPU, Input Lag, IA, Rede, Limpeza, Windows, Processos, Inicialização, Drivers e Energia</sub>
+</p>
+
+## Premium
 
 | | |
 |---|---|
-| **Otimizador IA** | Sugestões de otimização feitas para o seu PC |
+| **Otimizador IA** | Analisa o seu PC e sugere o que vale a pena |
 | **Automação** | Regras que aplicam ajustes sozinhas |
-| **Rede e RAM avançadas** | Controles extras para quem quer ir além |
-| **Temas** | Personalize a aparência do app |
-| **Sincronização** | Suas configurações acompanham a sua conta |
+| **Rede completa** | Teste de velocidade, diagnóstico e DNS |
+| **Benchmark** | Mede o desempenho do PC |
 
-<p align="center">
-  <img src="assets/boost.png" alt="Boost rápido" width="440" />
-  <img src="assets/memoria.png" alt="Memória" width="440" />
-</p>
-
-<p align="center">
-  <img src="assets/jogos.png" alt="Jogos" width="440" />
-  <img src="assets/hardware.png" alt="Hardware" width="440" />
-</p>
-
-<p align="center"><sub>Imagens ilustrativas, com dados e jogos de exemplo.</sub></p>
-
-## Como instalar
-
-1. Abra a página de [**Releases**](../../releases/latest) e baixe o arquivo `True.Optimizer_..._x64-setup.exe`.
-2. Execute o instalador.
-3. Pronto. Abra o True Optimizer e comece pelo **Painel** ou pelo **Boost rápido**.
-
-> **O Windows mostrou "O Windows protegeu o computador"?**
-> Clique em **Mais informações** e depois em **Executar assim mesmo**. As **atualizações** do app
-> são sempre verificadas por assinatura digital.
+O resto é grátis: Painel, Boost, Windows, Input Lag, GPU, IA, Memória, Processos, Jogos, Hardware, Inicialização,
+Limpeza, Armazenamento, Drivers, Energia e Restauração.
 
 ## Perguntas frequentes
 
-**É de graça?**
-Sim, os recursos principais são gratuitos. O Premium libera os extras com a sua conta True.
+<details><summary><b>É de graça?</b></summary>
 
-**Posso desfazer o que o app fez?**
-Sim. Tudo é registrado, e a aba **Restauração** permite voltar atrás. Além disso, fechar o app desfaz o que estava ativo, como o Modo Jogo e as automações.
+Sim. Quase tudo é gratuito. O Premium libera os extras acima com a sua conta True.
+</details>
 
-**Funciona no Mac ou no Linux?**
+<details><summary><b>Posso desfazer o que o app fez?</b></summary>
+
+Sim. Cada ajuste fica no histórico da aba **Restauração**, com botão de desfazer. Fechar o app desfaz o que estava ativo, como o Modo Jogo.
+</details>
+
+<details><summary><b>Dá ban em jogo com anticheat?</b></summary>
+
+Não. O True Optimizer só usa recursos públicos do Windows. Nada é injetado no jogo.
+</details>
+
+<details><summary><b>O Windows diz que o app não é seguro.</b></summary>
+
+O instalador ainda não tem certificado pago de assinatura de código. Clique em **Mais informações → Executar assim mesmo**.
+As atualizações dentro do app são sempre verificadas por assinatura digital.
+</details>
+
+<details><summary><b>Funciona no Mac ou no Linux?</b></summary>
+
 Por enquanto, só no Windows 10 e 11.
-
-**Como o app se atualiza?**
-Sozinho: ele detecta versões novas, confere a assinatura digital e instala.
-
-**Encontrei um problema ou tenho uma ideia.**
-Abra uma [issue aqui](../../issues).
+</details>
 
 ## Criadores
 
-<p align="center">Feito pela equipe da <a href="https://github.com/True-Ltda"><b>True Ltda</b></a>.</p>
-
 <p align="center">
-  <a href="https://github.com/yanghyperx"><img src="assets/criador-yang.svg" width="340" alt="Yang, Engenharia" /></a>
+  <a href="https://github.com/yanghyperx"><img src="assets/criador-yang.svg" width="340" alt="Yang, Engenharia"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/zHobbit02"><img src="assets/criador-victor.svg" width="340" alt="Victor, Produto e Design" /></a>
+  <a href="https://github.com/zHobbit02"><img src="assets/criador-victor.svg" width="340" alt="Victor, Produto e Design"></a>
 </p>
 
-## Suporte
+<p align="center">
+  Gostou? <b>Uma estrela neste repositório</b> ajuda mais gente a encontrar o True.
+</p>
 
-- Problemas e sugestões: [Issues](../../issues)
-- Novidades de cada versão: [Releases](../../releases)
-
-O código-fonte do True Optimizer não é público. Este repositório distribui os instaladores e as notas de cada versão.
-
----
-
-<details>
-<summary><b>English</b></summary>
-
-### True Optimizer: performance tuning for Windows, fully logged and reversible
-
-Dashboard, quick Boost, Windows tweaks, RAM, processes, games, hardware, startup, cleanup, network, benchmark,
-storage, drivers, power and restore, all in one app. Every change is logged and can be undone, and closing the app
-reverts whatever was active (Game Mode, automations).
-
-**Install:** download `True.Optimizer_..._x64-setup.exe` from the [latest release](../../releases/latest) and run it.
-If Windows SmartScreen warns you, click **More info → Run anyway**. Every in-app update is verified with a digital signature.
-
-**Premium (True account):** AI Optimizer, automation, advanced network and RAM controls, themes and sync.
-
-**Support:** [open an issue](../../issues). The source code is private; this repository only distributes the installers and release notes.
-
-</details>
-
-<p align="center"><sub>Feito com carinho · True</sub></p>
+<sub>Imagens com dados e jogos de exemplo. O código-fonte não é público: este repositório distribui os instaladores e as notas de cada versão. Feito pela <a href="https://github.com/True-Ltda">True</a>.</sub>
