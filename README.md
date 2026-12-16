@@ -1,142 +1,79 @@
 <p align="center">
-  <img src="assets/hero.svg" width="900" alt="Trueware Optimizer: mais FPS, menos atraso, tudo reversível">
+  <a href="../../releases/latest/download/Trueware-Setup.exe"><img src="assets/site/hero.gif" width="900" alt="Trueware Optimizer: mais desempenho no Windows, com tudo reversível"></a>
 </p>
 
 <p align="center">
-  <a href="../../releases/latest/download/Trueware-Setup.exe"><img alt="Baixar para Windows" src="https://img.shields.io/badge/%E2%AC%87%20BAIXAR%20AGORA-Windows%2010%20e%2011-ef4444?style=for-the-badge&labelColor=000"></a>
+  <a href="../../releases/latest/download/Trueware-Setup.exe"><img src="assets/site/baixar.png" width="266" alt="Baixar Trueware Optimizer"></a>
+</p>
+
+<p align="center">
+  <sub>Windows 10 e 11 · Grátis para usar · <a href="../../releases">Novidades</a> · <a href="https://true-ltda.github.io/">Site</a></sub>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/True-Ltda/trueware-optimizer-releases/stats/downloads.svg" width="900" alt="Número de instaladores baixados">
 </p>
 
-<p align="center">
-  <img src="assets/programa.svg" width="900" alt="Telas reais do Trueware Optimizer">
-</p>
-
-<table>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-jogo.svg" width="54" alt=""></td>
-    <td><b>Feito para jogos</b><br>Liga o Modo Jogo quando o jogo abre.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-    <td width="90" align="center"><img src="assets/ico-boost.svg" width="54" alt=""></td>
-    <td><b>Boost em um clique</b><br>Leve, Equilibrado ou Extremo.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-mouse.svg" width="54" alt=""></td>
-    <td><b>Menos input lag</b><br>Teclado e mouse sem atrasos.</td>
-    <td width="90" align="center"><img src="assets/ico-gpu.svg" width="54" alt=""></td>
-    <td><b>GPU no máximo</b><br>Sem economia e na maior taxa de tela.</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-semia.svg" width="54" alt=""></td>
-    <td><b>Sem IA forçada</b><br>Desliga Copilot, Recall e afins.</td>
-    <td width="90" align="center"><img src="assets/ico-rede.svg" width="54" alt=""></td>
-    <td><b>Rede sem mistério</b><br>Ping, jitter, perda e DNS.</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-limpeza.svg" width="54" alt=""></td>
-    <td><b>Limpeza honesta</b><br>Mostra quanto libera antes de apagar.</td>
-    <td width="90" align="center"><img src="assets/ico-reverter.svg" width="54" alt=""></td>
-    <td><b>Tudo reversível</b><br>Cada mudança fica no histórico.</td>
-  </tr>
-</table>
-
-## Modo Jogo automático
+<br>
 
 <p align="center">
-  <img src="assets/janela-jogo.svg" width="900" alt="Modo Jogo ligando sozinho">
+  <img src="assets/site/intro.png" width="900" alt="Trueware Optimizer: mais desempenho no Windows, com tudo registrado e reversível">
 </p>
-
-## Instalação em um clique
 
 <p align="center">
-  <img src="assets/janela-setup.svg" width="900" alt="Instalador Trueware">
+  <img src="assets/site/telas.gif" width="900" alt="Telas do Trueware Optimizer: Painel, Boost rápido, Memória, Jogos e Hardware">
 </p>
 
-<table>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-setup.svg" width="54" alt=""></td>
-    <td><b><a href="../../releases/latest/download/Trueware-Setup.exe">Trueware-Setup.exe</a></b><br>Recomendado.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-    <td width="90" align="center"><img src="assets/ico-pacote.svg" width="54" alt=""></td>
-    <td><b><a href="../../releases/latest">Instalador simples</a></b><br>Na página da última versão.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-  </tr>
-</table>
+<br>
 
-> Se o Windows avisar que protegeu o computador: **Mais informações → Executar assim mesmo**.
+<p align="center">
+  <img src="assets/site/teste.gif" width="900" alt="Ligue um ajuste e desfaça: Copilot, Recall e Copilot do Edge">
+</p>
 
-## Grátis e Premium
+<br>
 
-<table>
-  <tr>
-    <th></th>
-    <th>Recurso</th>
-    <th>Grátis</th>
-    <th>Premium</th>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-boost.svg" width="54" alt=""></td>
-    <td><b>Boost, Windows e GPU</b><br>Desempenho e input lag.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-jogo.svg" width="54" alt=""></td>
-    <td><b>Jogos e Modo Jogo</b><br>Perfil automático por jogo.</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-limpeza.svg" width="54" alt=""></td>
-    <td><b>Limpeza e inicialização</b><br>Arquivos, processos e drivers.</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-ia.svg" width="54" alt=""></td>
-    <td><b>Otimizador IA</b><br>Sugere o que vale a pena no seu PC.</td>
-    <td align="center">—</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-auto.svg" width="54" alt=""></td>
-    <td><b>Automação</b><br>Regras que aplicam ajustes sozinhas.</td>
-    <td align="center">—</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-rede.svg" width="54" alt=""></td>
-    <td><b>Rede completa</b><br>Velocidade, diagnóstico e DNS.</td>
-    <td align="center">—</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-bench.svg" width="54" alt=""></td>
-    <td><b>Benchmark</b><br>Mede o desempenho do PC.</td>
-    <td align="center">—</td>
-    <td align="center">✅</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/site/recursos.png" width="900" alt="Recursos grátis e Premium">
+</p>
 
-<details><summary><b>Perguntas rápidas</b></summary>
+<br>
 
-<table>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-preco.svg" width="54" alt=""></td>
-    <td><b>É de graça?</b><br>Quase tudo. O Premium libera os extras.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-    <td width="90" align="center"><img src="assets/ico-escudo.svg" width="54" alt=""></td>
-    <td><b>Dá ban com anticheat?</b><br>Não. Nada é injetado no jogo.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-auto.svg" width="54" alt=""></td>
-    <td><b>Tinha o True Optimizer?</b><br>Dados, conta e plano continuam.</td>
-    <td width="90" align="center"><img src="assets/ico-tela.svg" width="54" alt=""></td>
-    <td><b>Mac ou Linux?</b><br>Só Windows 10 e 11.</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/site/premium.png" width="900" alt="Premium: pague só pelo app que você usa">
+</p>
 
+<p align="center">
+  <img src="assets/site/instalar.png" width="900" alt="O Windows vai avisar. Veja como passar.">
+</p>
+
+<br>
+
+<details><summary><b>É de graça?</b></summary>
+
+Sim. Os recursos principais são grátis. O Premium libera os extras e é ativado dentro do app.
 </details>
 
-## Criadores
+<details><summary><b>O Trueware Optimizer pode estragar meu Windows?</b></summary>
+
+Todo ajuste guarda o valor anterior e tem desfazer. Ele não mexe no Defender, no Windows Update, no firewall nem em serviços do sistema.
+</details>
+
+<details><summary><b>O Premium do Trueware Download vale no Optimizer?</b></summary>
+
+Não. Cada app tem o seu Premium, e cada chave vale para 1 PC.
+</details>
+
+<details><summary><b>Como a chave chega?</b></summary>
+
+Por e-mail, depois que o pagamento é confirmado. Você cola a chave na sua conta, dentro do app.
+</details>
+
+<details><summary><b>Funciona no Mac ou no Linux?</b></summary>
+
+Ainda não. É para Windows 10 e 11.
+</details>
+
+<br>
 
 <p align="center">
   <a href="https://github.com/yanghyperx"><img src="assets/criador-yang.svg" width="340" alt="Yang, Engenharia"></a>
@@ -145,6 +82,9 @@
 </p>
 
 <p align="center">
-  <a href="../../releases">Novidades</a> · <a href="../../issues">Reportar um problema</a><br>
-  <sub>Telas do programa com dados de exemplo; as demais janelas são ilustrações. © Trueware</sub>
+  <img src="assets/site/marca.png" width="900" alt="Trueware">
+</p>
+
+<p align="center">
+  <sub><a href="../../releases">Novidades</a> · <a href="../../issues">Reportar um problema</a> · <a href="https://true-ltda.github.io/">true-ltda.github.io</a><br>Imagens ilustrativas, com dados e jogos de exemplo. © Trueware</sub>
 </p>
