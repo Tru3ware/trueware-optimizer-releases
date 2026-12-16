@@ -1,0 +1,39 @@
+# Redraws the download counter shown in the README. It is pushed to the `stats` branch so the history of
+# main (and its contributor list) stays untouched.
+name: Download counter
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/counter.mjs, .github/workflows/counter.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: counter
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the counter
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/counter.mjs "$RUNNER_TEMP/downloads.svg"
+
+      - name: Publish on the stats branch
+        run: |
+          git checkout -q --orphan stats-new
+          git rm -rqf .
+          cp "$RUNNER_TEMP/downloads.svg" .
+          git add downloads.svg
+          git -c user.name="Trueware" -c user.email="counter@users.noreply.github.com" commit -qm "Contador"
+          git push -qf origin stats-new:stats
