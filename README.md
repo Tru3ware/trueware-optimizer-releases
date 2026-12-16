@@ -43,8 +43,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yanghyperx"><img src="assets/site/yang.png" width="440" alt="Yang, Engenharia"></a>
-  <a href="https://github.com/zHobbit02"><img src="assets/site/victor.png" width="440" alt="Victor, Produto e Design"></a>
+  <a href="https://github.com/yanghyperx"><img src="assets/site/yang.png" width="410" alt="Yang, Engenharia"></a>
+  <a href="https://github.com/zHobbit02"><img src="assets/site/victor.png" width="410" alt="Victor, Produto e Design"></a>
 </p>
 
 <p align="center">
