@@ -1,25 +1,25 @@
 <p align="center">
-  <a href="../../releases/latest/download/Trueware-Setup.exe"><img src="assets/site/hero.gif" width="900" alt="Trueware Optimizer: mais desempenho no Windows, com tudo reversível"></a>
+  <a href="../../releases/latest/download/Trueware-Setup.exe"><img src="assets/site/hero.webp" width="900" alt="True Optimizer: mais desempenho no Windows, com tudo reversível"></a>
 </p>
 
 <p align="center">
-  <a href="../../releases/latest/download/Trueware-Setup.exe"><img src="assets/site/baixar.png" width="300" alt="Baixar Trueware Optimizer"></a>
+  <a href="../../releases/latest/download/Trueware-Setup.exe"><img src="assets/site/baixar.png" width="300" alt="Baixar True Optimizer"></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/True-Ltda/trueware-optimizer-releases/stats/downloads.svg" width="900" alt="Downloads ao vivo">
+  <img src="https://raw.githubusercontent.com/Tru3ware/trueware-optimizer-releases/stats/downloads.svg" width="900" alt="Downloads ao vivo">
 </p>
 
 <p align="center">
-  <img src="assets/site/intro.png" width="900" alt="Trueware Optimizer: mais desempenho no Windows, com tudo registrado e reversível">
+  <img src="assets/site/intro.png" width="900" alt="True Optimizer: mais desempenho no Windows, com tudo registrado e reversível">
 </p>
 
 <p align="center">
-  <img src="assets/site/telas.gif" width="900" alt="Telas do Trueware Optimizer: Painel, Boost rápido, Memória, Jogos e Hardware">
+  <img src="assets/site/telas.webp" width="900" alt="Telas do True Optimizer: Painel, Boost rápido, Memória, Jogos e Hardware">
 </p>
 
 <p align="center">
-  <img src="assets/site/teste.gif" width="900" alt="Ligue um ajuste e desfaça: Copilot, Recall e Copilot do Edge">
+  <img src="assets/site/teste.webp" width="900" alt="Ligue um ajuste e desfaça: Copilot, Recall e Copilot do Edge">
 </p>
 
 <p align="center">
@@ -52,5 +52,5 @@
 </p>
 
 <p align="center">
-  <sub><a href="../../releases">Novidades</a> · <a href="../../issues">Reportar um problema</a> · <a href="https://true-ltda.github.io/">true-ltda.github.io</a><br>Imagens ilustrativas, com dados e jogos de exemplo. © Trueware</sub>
+  <sub><a href="../../releases">Novidades</a> · <a href="../../issues">Reportar um problema</a> · <a href="https://tru3ware.github.io/">tru3ware.github.io</a><br>Imagens ilustrativas, com dados e jogos de exemplo. © Trueware</sub>
 </p>

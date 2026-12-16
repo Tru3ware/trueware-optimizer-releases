@@ -35,7 +35,7 @@ export function draw(total, when) {
 <style>.d{animation:roll 3.2s cubic-bezier(.16,.84,.24,1) both}@keyframes roll{from{transform:translateY(0)}to{transform:translateY(var(--to))}}
 .p{animation:p 1.8s ease-out infinite;transform-origin:44px 40px}@keyframes p{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect width="900" height="250" rx="20" fill="#000"/><rect x=".5" y=".5" width="899" height="249" rx="19.5" fill="none" stroke="#1f1f1f"/>
+<rect width="900" height="250" rx="20" fill="#000"/>
 <defs><clipPath id="c"><rect x="0" y="${top}" width="900" height="${H}"/></clipPath>
 <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000"/></linearGradient></defs>
 <g font-family="Inter,'Segoe UI',system-ui,-apple-system,Arial,sans-serif" text-anchor="middle">
@@ -50,7 +50,7 @@ export function draw(total, when) {
 `;
 }
 
-const repo = process.env.GITHUB_REPOSITORY || 'True-Ltda/trueware-optimizer-releases';
+const repo = process.env.GITHUB_REPOSITORY || 'Tru3ware/trueware-optimizer-releases';
 const total = count(await allReleases(repo));
 const when = new Date().toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).replace(',', ' às');
 writeFileSync(process.argv[2] || 'downloads.svg', draw(total, when));
