@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/janela-boost.svg" width="900" alt="Boost em um clique">
+  <img src="assets/programa.svg" width="900" alt="Telas reais do Trueware Optimizer">
 </p>
 
 <table>
@@ -136,14 +136,6 @@
 
 </details>
 
-<details><summary><b>Telas do programa</b></summary>
-
-<p align="center">
-  <img src="assets/telas.gif" width="860" alt="Telas do programa">
-</p>
-
-</details>
-
 ## Criadores
 
 <p align="center">
@@ -154,5 +146,5 @@
 
 <p align="center">
   <a href="../../releases">Novidades</a> · <a href="../../issues">Reportar um problema</a><br>
-  <sub>As janelas são ilustrações animadas com dados de exemplo. © Trueware</sub>
+  <sub>Telas do programa com dados de exemplo; as demais janelas são ilustrações. © Trueware</sub>
 </p>
