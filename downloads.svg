@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="22 downloads">
+<style>.d{animation:roll 3.2s cubic-bezier(.16,.84,.24,1) both}@keyframes roll{from{transform:translateY(0)}to{transform:translateY(var(--to))}}
+.p{animation:p 1.8s ease-out infinite;transform-origin:44px 40px}@keyframes p{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="900" height="250" rx="20" fill="#000"/>
+<defs><clipPath id="c"><rect x="0" y="58" width="900" height="96"/></clipPath>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000"/></linearGradient></defs>
+<g font-family="Inter,'Segoe UI',system-ui,-apple-system,Arial,sans-serif" text-anchor="middle">
+<circle class="p" cx="44" cy="40" r="5" fill="#fff"/><circle cx="44" cy="40" r="5" fill="#fff"/>
+<text x="60" y="45" font-size="13" letter-spacing="2.5" fill="#a6a6a6" text-anchor="start">AO VIVO</text>
+<text x="856" y="45" font-size="13" fill="#666" text-anchor="end">atualizado 19/12 às 05:39</text>
+<g clip-path="url(#c)" font-size="86" font-weight="300" fill="#fff" letter-spacing="-2"><g class="d" style="--to:-2112px;transform:translateY(-2112px)"><text x="418" y="136">0</text><text x="418" y="232">1</text><text x="418" y="328">2</text><text x="418" y="424">3</text><text x="418" y="520">4</text><text x="418" y="616">5</text><text x="418" y="712">6</text><text x="418" y="808">7</text><text x="418" y="904">8</text><text x="418" y="1000">9</text><text x="418" y="1096">0</text><text x="418" y="1192">1</text><text x="418" y="1288">2</text><text x="418" y="1384">3</text><text x="418" y="1480">4</text><text x="418" y="1576">5</text><text x="418" y="1672">6</text><text x="418" y="1768">7</text><text x="418" y="1864">8</text><text x="418" y="1960">9</text><text x="418" y="2056">0</text><text x="418" y="2152">1</text><text x="418" y="2248">2</text></g><g class="d" style="--to:-1152px;transform:translateY(-1152px)"><text x="482" y="136">0</text><text x="482" y="232">1</text><text x="482" y="328">2</text><text x="482" y="424">3</text><text x="482" y="520">4</text><text x="482" y="616">5</text><text x="482" y="712">6</text><text x="482" y="808">7</text><text x="482" y="904">8</text><text x="482" y="1000">9</text><text x="482" y="1096">0</text><text x="482" y="1192">1</text><text x="482" y="1288">2</text></g></g>
+<rect x="0" y="58" width="900" height="96" fill="url(#f)"/>
+<text x="450" y="196" font-size="15" letter-spacing="6" fill="#c4c4c4">DOWNLOADS</text>
+<text x="450" y="222" font-size="13" fill="#666">todas as versões, contando instalador e atualizações</text></g>
+</svg>
